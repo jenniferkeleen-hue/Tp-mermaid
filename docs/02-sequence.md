@@ -51,8 +51,15 @@ sequenceDiagram
 
 ## Responsabilités et justification
 
-Expliquer les cinq participants, les alternatives et l’ordre de persistance.
+- Le **client** choisit le logement et les dates, et reçoit le résultat.
+- Le **navigateur** transmet la demande et affiche la réponse. Il n’accède ni au stockage ni au prestataire.
+- L’**API** contrôle les dates et orchestre les opérations.
+- Le **stockage** conserve les données et exécute `creerSiDisponible` de façon atomique (service abstrait).
+- Le **paiement** accepte ou refuse, sans modifier lui-même la réservation.
+
+L’état est enregistré avant d’être communiqué, pour ne pas annoncer une confirmation qui n’existe pas. Le flowchart montre les décisions du parcours ; la séquence montre les messages entre composants et leur ordre.
 
 ## Vérification
 
-Règles couvertes, messages relus et environnement de rendu : à compléter.
+Règles couvertes, messages relus et environnement de rendu : R01 à R05 et R10. Aucune flèche entre le navigateur et le stockage ou le paiement. Aucune demande de paiement sur les branches « dates invalides » et « indisponible ».
+

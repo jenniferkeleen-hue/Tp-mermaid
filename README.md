@@ -1,7 +1,5 @@
 # Bibi Séjours — Documentation de réservation
 
-Auteur : Brice LABEJOF.
-
 ## Objectif
 
 Documenter la réservation d’un logement sur le site fictif Bibi Séjours, pour qu’un développeur sache quand une réservation est confirmée et qu’un testeur sache quels cas vérifier.

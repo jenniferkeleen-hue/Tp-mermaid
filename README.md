@@ -14,9 +14,9 @@ Documenter la réservation d’un logement sur le site fictif Bibi Séjours, pou
 
 ## Environnement de rendu
 
-Outil et version : à compléter.
+Outil et version : VS Code [version], aperçu Markdown (Ctrl+Shift+V).
 
-Plateforme cible et date de vérification : à compléter après vérification réelle.
+Plateforme cible et date de vérification : GitHub, rendu des quatre diagrammes vérifié le [date].
 
 ## État du travail
 

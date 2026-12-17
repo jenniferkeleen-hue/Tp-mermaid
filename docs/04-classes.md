@@ -64,4 +64,7 @@ classDiagram
 
 ## Justifications et limites
 
-Statut de réservation, résultat de paiement, association et composition : à compléter.
+Le **statut** décrit l’avancement de la réservation sur tout son cycle de vie. Le **résultat** décrit seulement la réponse du prestataire à une tentative. Une réservation peut par exemple être annulée ou expirer sans aucun résultat de paiement.
+
+Une **association** indique un lien entre des objets. Une **composition** ajoute que la partie dépend du tout pour exister et disparaît avec lui. Un client et un logement existent sans réservation, et le contrat ne fixe aucune règle de suppression : on garde donc des associations simples.
+
